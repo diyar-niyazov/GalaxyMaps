@@ -22,7 +22,7 @@ We built it at BigRed//Hacks 2026, where the theme was Navigation.
 
 <p>
   <img src="docs/screenshots/02-saturn-detail.png" width="49%" alt="Saturn's destination card">
-  <img src="docs/screenshots/earth-mars-route-final.png" width="49%" alt="Directions from Earth to Mars">
+  <img src="docs/screenshots/mission-control.png" width="49%" alt="Asking Grok about the Andromeda Galaxy in Mission Control">
 </p>
 
 ## Running it locally
